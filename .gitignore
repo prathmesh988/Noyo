@@ -11,3 +11,5 @@ videos/
 # AWS & SSH / SSL Keys
 *.pem
 *.key
+config.bat
+node_modules
